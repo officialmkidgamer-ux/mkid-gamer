@@ -1,0 +1,6 @@
+{
+  "name": "CODM Intel Companion",
+  "description": "An interactive Call of Duty: Mobile tactical companion. Features an interactive Gunsmith builder, visual maps and class directory, tactics guidelines, and a Gemini-powered AI gunsmith advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
